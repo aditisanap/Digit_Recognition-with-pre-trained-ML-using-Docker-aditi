@@ -1,0 +1,4 @@
+[server]
+headless=True
+runOnSave=True
+fileWatcherType = "poll"
